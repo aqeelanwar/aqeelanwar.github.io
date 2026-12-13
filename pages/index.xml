@@ -2,60 +2,80 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Pages on Aqeel Anwar</title>
-    <link>https://example.org/pages/</link>
+    <link>https://aqeelanwar.github.io/pages/</link>
     <description>Recent content in Pages on Aqeel Anwar</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Aqeel Anwar</copyright>
-    <atom:link href="https://example.org/pages/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://aqeelanwar.github.io/pages/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title></title>
-      <link>https://example.org/pages/pub/</link>
+      <link>https://aqeelanwar.github.io/pages/pub/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://example.org/pages/pub/</guid>
-      <description>Selected Work # Filter by: All Publications Patents Dissertation [1] Aqeel Anwar, T.</description>
+      <guid>https://aqeelanwar.github.io/pages/pub/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>A Lineage of Ideas</title>
+      <link>https://aqeelanwar.github.io/pages/lineage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://aqeelanwar.github.io/pages/lineage/</guid>
+      <description></description>
       
     </item>
     
     <item>
       <title>About Me</title>
-      <link>https://example.org/pages/about/</link>
+      <link>https://aqeelanwar.github.io/pages/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://example.org/pages/about/</guid>
-      <description>Hi, I am Aqeel Anwar, a Senior Machine Learning Engineer at NVIDIA, where I work on advancing the perception systems that power autonomous vehicles.</description>
-      
-    </item>
-    
-    <item>
-      <title>Tech Blog</title>
-      <link>https://example.org/pages/tech/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://example.org/pages/tech/</guid>
-      <description>Content Creation # I like to create easy-to-understand visualizations (still/animated) for various Machine Learning topics.</description>
+      <guid>https://aqeelanwar.github.io/pages/about/</guid>
+      <description></description>
       
     </item>
     
     <item>
       <title>Travel</title>
-      <link>https://example.org/pages/travel/</link>
+      <link>https://aqeelanwar.github.io/pages/travel/map/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://example.org/pages/travel/</guid>
-      <description>Travel has always been a passion of mine — a way to explore new cultures, challenge perspectives, and collect stories along the way.</description>
+      <guid>https://aqeelanwar.github.io/pages/travel/map/</guid>
+      <description></description>
       
     </item>
     
     <item>
-      <title>Work Experience</title>
-      <link>https://example.org/pages/work/</link>
+      <title>Travel</title>
+      <link>https://aqeelanwar.github.io/pages/travel/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://example.org/pages/work/</guid>
-      <description>Senior Machine Learning Engineer — Autonomous Vehicles NVIDIA Corporation, Santa Clara, CA Jun 2021 - Present Improving perception DNN performance for autonomous vehicles using computer vision, machine learning, and synthetic data generation.</description>
+      <guid>https://aqeelanwar.github.io/pages/travel/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Work</title>
+      <link>https://aqeelanwar.github.io/pages/work/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://aqeelanwar.github.io/pages/work/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Writing &amp; Visualizations</title>
+      <link>https://aqeelanwar.github.io/pages/tech/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://aqeelanwar.github.io/pages/tech/</guid>
+      <description></description>
       
     </item>
     

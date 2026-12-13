@@ -3,60 +3,70 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://example.org/</loc>
+    <loc>https://aqeelanwar.github.io/</loc>
     <lastmod>2025-07-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/posts/</loc>
+    <loc>https://aqeelanwar.github.io/posts/</loc>
     <lastmod>2025-07-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/posts/1753642463530-workexperience/</loc>
+    <loc>https://aqeelanwar.github.io/posts/1753642463530-workexperience/</loc>
     <lastmod>2025-07-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/pages/pub/</loc>
+    <loc>https://aqeelanwar.github.io/pages/pub/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/pages/about/</loc>
+    <loc>https://aqeelanwar.github.io/pages/lineage/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/pages/</loc>
+    <loc>https://aqeelanwar.github.io/pages/about/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/pages/tech/</loc>
+    <loc>https://aqeelanwar.github.io/pages/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/pages/travel/</loc>
+    <loc>https://aqeelanwar.github.io/pages/travel/map/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/pages/work/</loc>
+    <loc>https://aqeelanwar.github.io/pages/travel/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/work/1753643246604-work/</loc>
+    <loc>https://aqeelanwar.github.io/pages/work/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://example.org/work/</loc>
+    <loc>https://aqeelanwar.github.io/work/1753643246604-work/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://aqeelanwar.github.io/work/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://aqeelanwar.github.io/pages/tech/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
